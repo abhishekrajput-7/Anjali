@@ -51,6 +51,26 @@ transition:.5s ease;
     box-shadow:0 20px 45px rgba(0,0,0,.35);
 }
 
+.gallery .photo-card:nth-child(10){
+    grid-column:span 2;
+}
+
+.gallery .photo-card:nth-child(10) img{
+    height:420px;
+}
+
+@media (max-width:700px){
+
+.gallery .photo-card:nth-child(10){
+    grid-column:span 1;
+}
+
+.gallery .photo-card:nth-child(10) img{
+    height:280px;
+}
+
+}
+
 .photo-card:hover{
     transform:translateY(-10px) scale(1.02);
     border-color:#f3b6c8;
